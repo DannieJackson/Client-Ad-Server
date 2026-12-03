@@ -1,0 +1,15 @@
+<?php
+$ads = json_decode((string) @file_get_contents(__DIR__ . '/ads.json'), true);
+
+if (!is_array($ads) || count($ads) === 0) {
+    http_response_code(503);
+    exit('No ads are available.');
+}
+
+$ad = $ads[random_int(0, count($ads) - 1)];
+
+function escapeHtml(string $value): string
+{
+    return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+?>

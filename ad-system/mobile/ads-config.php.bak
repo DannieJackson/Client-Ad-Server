@@ -1,0 +1,8 @@
+<?php
+define('ADS_ADMIN_USER', 'Dan');
+define('ADS_ADMIN_PASSWORD', 'Dansgate984#');
+
+define('DB_HOST', 'your-database-hostname');
+define('DB_NAME', 'your-database-name');
+define('DB_USER', 'your-database-username');
+define('DB_PASS', 'your-database-password');

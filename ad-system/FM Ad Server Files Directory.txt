@@ -1,0 +1,49 @@
+﻿FM Client Ad Server
+
+This is the list of folder directories and their files within this ad server application.
+Based upon those that are the origin of this project.
+
+htdocs/
+└── ad-system/
+    ├── ads-config.php
+    ├── db.php
+    ├── lib.php
+    ├── auth.php                  # Shared session and authentication helpers
+    ├── register.php             # Advertiser account registration
+    ├── login.php                # Sign-in
+    ├── logout.php               # Sign-out
+    ├── dashboard.php            # Advertiser’s ads, stats, and chart
+    ├── create-ad.php            # Submit an ad and upload its image
+    ├── admin-ads.php             # Approve or reject submitted ads
+    ├── admin-overview.php        # Combined admin activity and wallet figures
+    ├── serve-ad.php              # Select and display an active ad by zone
+    ├── click-ad.php              # Record a click and redirect to the saved URL
+    ├── stats.php                 # Existing legacy stats page
+    ├── uploads/
+    │   ├── .htaccess             # Prevent uploaded files from running as code
+    │   └── [uploaded image files]
+    └── zones/
+        ├── main/
+        │   ├── zone-config.php
+        │   ├── ads.json
+        │   ├── admin.php          # Legacy zone manager; not used by the new account flow
+        │   ├── show-ad.php        # Legacy ad-serving file
+        │   └── click.php          # Legacy click-tracking file
+        ├── mobile/
+        │   ├── zone-config.php
+        │   ├── ads.json
+        │   ├── admin.php
+        │   ├── show-ad.php
+        │   └── click.php
+        ├── articles/
+        │   ├── zone-config.php
+        │   ├── ads.json
+        │   ├── admin.php
+        │   ├── show-ad.php
+        │   └── click.php
+        └── sidebar/
+            ├── zone-config.php
+            ├── ads.json
+            ├── admin.php
+            ├── show-ad.php
+            └── click.php

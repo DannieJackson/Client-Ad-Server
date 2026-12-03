@@ -1,0 +1,18 @@
+<?php
+$ads = json_decode((string) @file_get_contents(__DIR__ . '/ads.json'), true);
+
+if (!is_array($ads) || count($ads) === 0) {
+    exit('No ads are available.');
+}
+
+$ad = $ads[random_int(0, count($ads) - 1)];
+
+function h(string $value): string {
+    return htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+}
+?>
+<a href="<?= h($ad['url']) ?>">
+    <img src="<?= h($ad['image']) ?>"
+         alt="<?= h($ad['alt'] ?? '') ?>"
+         style="max-width:100%; height:auto;">
+</a>
